@@ -38350,6 +38350,251 @@
           ]
         }
       ]
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TutAndar",
+      "persistentUuid": "545d5792-81b2-4e3e-b48c-648b50550555",
+      "smoothed": false,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "TextContainer",
+          "type": "TextContainerCapability::TextContainerBehavior"
+        }
+      ],
+      "string": "A / D\nANDAR",
+      "font": "PixelOperator8-Bold.ttf",
+      "textAlignment": "center",
+      "characterSize": 44,
+      "color": {
+        "r": 255,
+        "g": 230,
+        "b": 120
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 6,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": false,
+        "underlined": false,
+        "text": "A / D\nANDAR",
+        "font": "PixelOperator8-Bold.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 44,
+        "lineHeight": 0,
+        "color": "255;230;120"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TutPular",
+      "persistentUuid": "bed41bea-500b-4bd8-8e27-1183e3a1e6be",
+      "smoothed": false,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "TextContainer",
+          "type": "TextContainerCapability::TextContainerBehavior"
+        }
+      ],
+      "string": "W\nPULAR",
+      "font": "PixelOperator8-Bold.ttf",
+      "textAlignment": "center",
+      "characterSize": 44,
+      "color": {
+        "r": 255,
+        "g": 230,
+        "b": 120
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 6,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": false,
+        "underlined": false,
+        "text": "W\nPULAR",
+        "font": "PixelOperator8-Bold.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 44,
+        "lineHeight": 0,
+        "color": "255;230;120"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TutAtaque",
+      "persistentUuid": "6f51f709-031d-42d8-9b97-80ecdd8c549c",
+      "smoothed": false,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "TextContainer",
+          "type": "TextContainerCapability::TextContainerBehavior"
+        }
+      ],
+      "string": "INIMIGO!\nJ = ATACAR\nrepita = combo",
+      "font": "PixelOperator8-Bold.ttf",
+      "textAlignment": "center",
+      "characterSize": 44,
+      "color": {
+        "r": 255,
+        "g": 230,
+        "b": 120
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 6,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": false,
+        "underlined": false,
+        "text": "INIMIGO!\nJ = ATACAR\nrepita = combo",
+        "font": "PixelOperator8-Bold.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 44,
+        "lineHeight": 0,
+        "color": "255;230;120"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TutAtaqueForte",
+      "persistentUuid": "5d2690cf-20c0-4c63-85ca-600853728cc9",
+      "smoothed": false,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "TextContainer",
+          "type": "TextContainerCapability::TextContainerBehavior"
+        }
+      ],
+      "string": "GOLPE FORTE\nsegure K e solte",
+      "font": "PixelOperator8-Bold.ttf",
+      "textAlignment": "center",
+      "characterSize": 44,
+      "color": {
+        "r": 255,
+        "g": 230,
+        "b": 120
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 6,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": false,
+        "underlined": false,
+        "text": "GOLPE FORTE\nsegure K e solte",
+        "font": "PixelOperator8-Bold.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 44,
+        "lineHeight": 0,
+        "color": "255;230;120"
+      }
+    },
+    {
+      "assetStoreId": "",
+      "bold": false,
+      "italic": false,
+      "name": "TutDash",
+      "persistentUuid": "9a253fa9-953e-47bc-bd29-3b1da491bff3",
+      "smoothed": false,
+      "type": "TextObject::Text",
+      "underlined": false,
+      "variables": [],
+      "effects": [],
+      "behaviors": [
+        {
+          "name": "TextContainer",
+          "type": "TextContainerCapability::TextContainerBehavior"
+        }
+      ],
+      "string": "ESPAÇO = DASH\natravessa vãos",
+      "font": "PixelOperator8-Bold.ttf",
+      "textAlignment": "center",
+      "characterSize": 44,
+      "color": {
+        "r": 255,
+        "g": 230,
+        "b": 120
+      },
+      "content": {
+        "bold": false,
+        "isOutlineEnabled": true,
+        "isShadowEnabled": false,
+        "italic": false,
+        "outlineColor": "0;0;0",
+        "outlineThickness": 6,
+        "shadowAngle": 90,
+        "shadowBlurRadius": 2,
+        "shadowColor": "0;0;0",
+        "shadowDistance": 4,
+        "shadowOpacity": 127,
+        "smoothed": false,
+        "underlined": false,
+        "text": "ESPAÇO = DASH\natravessa vãos",
+        "font": "PixelOperator8-Bold.ttf",
+        "textAlignment": "center",
+        "verticalTextAlignment": "top",
+        "characterSize": 44,
+        "lineHeight": 0,
+        "color": "255;230;120"
+      }
     }
   ],
   "objectsFolderStructure": {
@@ -39945,6 +40190,26 @@
       },
       {
         "objectName": "BringerOfDeathSpell"
+      },
+      {
+        "folderName": "Tutorial",
+        "children": [
+          {
+            "objectName": "TutAndar"
+          },
+          {
+            "objectName": "TutPular"
+          },
+          {
+            "objectName": "TutAtaque"
+          },
+          {
+            "objectName": "TutAtaqueForte"
+          },
+          {
+            "objectName": "TutDash"
+          }
+        ]
       }
     ]
   },
@@ -39968,6 +40233,26 @@
         },
         {
           "name": "Snake"
+        }
+      ]
+    },
+    {
+      "name": "TextosTutorial",
+      "objects": [
+        {
+          "name": "TutAndar"
+        },
+        {
+          "name": "TutPular"
+        },
+        {
+          "name": "TutAtaque"
+        },
+        {
+          "name": "TutAtaqueForte"
+        },
+        {
+          "name": "TutDash"
         }
       ]
     }
@@ -224690,6 +224975,81 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "TutAndar",
+          "persistentUuid": "b0c52db0-f24f-40a2-b0f7-29fcae02df5e",
+          "width": 0,
+          "x": 364,
+          "y": 380,
+          "zOrder": 100002,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "TutPular",
+          "persistentUuid": "3ab37a41-afd7-47f8-a750-e0e1dc739032",
+          "width": 0,
+          "x": 744,
+          "y": 380,
+          "zOrder": 100002,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "TutAtaque",
+          "persistentUuid": "c4a4ab9a-8855-40e4-b49d-93921445facc",
+          "width": 0,
+          "x": 769,
+          "y": 200,
+          "zOrder": 100002,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "TutAtaqueForte",
+          "persistentUuid": "16178249-a898-416e-b0bd-22fe6845eb0a",
+          "width": 0,
+          "x": 1333,
+          "y": 250,
+          "zOrder": 100002,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "TutDash",
+          "persistentUuid": "d830a61d-0278-4517-a05a-1b71dc246e53",
+          "width": 0,
+          "x": 2030,
+          "y": 280,
+          "zOrder": 100002,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "objects": [
@@ -225084,6 +225444,167 @@
             "includeConfig": 0
           },
           "target": "InimigosGlobaisEvents"
+        },
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "Tutorial",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "parameters": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Hide"
+                  },
+                  "parameters": [
+                    "TextosTutorial"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "TutAndar",
+                    "Vagabundo",
+                    "398",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TutAndar",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "TutPular",
+                    "Vagabundo",
+                    "366",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TutPular",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "TutAtaque",
+                    "Vagabundo",
+                    "438",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TutAtaque",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "TutAtaqueForte",
+                    "Vagabundo",
+                    "483",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TutAtaqueForte",
+                    ""
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "Distance"
+                  },
+                  "parameters": [
+                    "TutDash",
+                    "Vagabundo",
+                    "469",
+                    ""
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "Show"
+                  },
+                  "parameters": [
+                    "TutDash",
+                    ""
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ],
       "layers": [
@@ -467721,6 +468242,140 @@
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 192,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Snake",
+          "persistentUuid": "bcfbe026-7c08-46e7-80f4-d80df4c8dfd0",
+          "width": 192,
+          "x": 1100,
+          "y": 832,
+          "zOrder": -76,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 576,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Orc",
+          "persistentUuid": "55949bbc-e3d6-4409-a6ec-ada8fa0d8f7b",
+          "width": 576,
+          "x": 1900,
+          "y": 959,
+          "zOrder": 100001,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 192,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Bat",
+          "persistentUuid": "a196f3a4-5d11-42d5-bcf0-07c3d37859ef",
+          "width": 192,
+          "x": 3520,
+          "y": 360,
+          "zOrder": -78,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 192,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Snake",
+          "persistentUuid": "4dfa5f31-5570-492f-bc20-93d42991112b",
+          "width": 192,
+          "x": 2500,
+          "y": 0,
+          "zOrder": -76,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 192,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Bat",
+          "persistentUuid": "f7c15032-bae0-4a6f-9c4e-c5208e3b6566",
+          "width": 192,
+          "x": 1792,
+          "y": -426,
+          "zOrder": -78,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 192,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Bat",
+          "persistentUuid": "8870ff3c-af31-47db-8c18-b6646ef0d12d",
+          "width": 192,
+          "x": -416,
+          "y": -1426,
+          "zOrder": -78,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 576,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Hallokin",
+          "persistentUuid": "a5202d71-95c2-4a68-9db1-d00beb26186c",
+          "width": 864,
+          "x": 1300,
+          "y": -1345,
+          "zOrder": 100001,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "BarraVidaInimigo",
+          "persistentUuid": "4a0ee01e-325e-4225-a47b-036a0d38b6ab",
+          "width": 0,
+          "x": 0,
+          "y": 0,
+          "zOrder": 100000,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
         }
       ],
       "objects": [],
@@ -510827,6 +511482,72 @@
           "x": 0,
           "y": -5000,
           "zOrder": 500,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 192,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Bat",
+          "persistentUuid": "4e95583c-7fe4-432f-8988-892dc6b9ee5c",
+          "width": 192,
+          "x": 1024,
+          "y": 244,
+          "zOrder": 35,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 192,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Bat",
+          "persistentUuid": "543b1c96-0612-465a-bf34-85fb3b82bde4",
+          "width": 192,
+          "x": 2176,
+          "y": 244,
+          "zOrder": 35,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": true,
+          "depth": 1,
+          "height": 192,
+          "keepRatio": true,
+          "layer": "",
+          "name": "Snake",
+          "persistentUuid": "fc939e62-7d71-4a52-be1c-cba55cd28ed3",
+          "width": 192,
+          "x": 2560,
+          "y": 832,
+          "zOrder": 35,
+          "numberProperties": [],
+          "stringProperties": [],
+          "initialVariables": []
+        },
+        {
+          "angle": 0,
+          "customSize": false,
+          "height": 0,
+          "layer": "",
+          "name": "BarraVidaInimigo",
+          "persistentUuid": "73308d3d-bca2-4c6a-a2a6-fcf69cc25807",
+          "width": 0,
+          "x": 0,
+          "y": 0,
+          "zOrder": 100000,
           "numberProperties": [],
           "stringProperties": [],
           "initialVariables": []
