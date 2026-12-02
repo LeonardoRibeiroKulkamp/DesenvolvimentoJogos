@@ -1,7 +1,7 @@
 {
   "firstLayout": "Menu",
   "gdVersion": {
-    "build": 287,
+    "build": 281,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -6782,6 +6782,156 @@
         "name": "assets/Bringer-Of-Death/Individual Sprite/Walk/Bringer-of-Death_Walk_8.png",
         "smoothed": true,
         "userAdded": false
+      },
+      {
+        "file": "audio/bat/ogg/bat_01.ogg",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/bat/ogg/bat_01.ogg",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/bat/ogg/bat_02.ogg",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/bat/ogg/bat_02.ogg",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/bat/ogg/bat_03.ogg",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/bat/ogg/bat_03.ogg",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/snake/snake-bite.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/snake/snake-bite.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/snake/snake-dying.mp3",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/snake/snake-dying.mp3",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/orc/attack1.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/orc/attack1.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/orc/hit1.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/orc/hit1.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/orc/death1.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/orc/death1.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/boss/blade_01.ogg",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/boss/blade_01.ogg",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/boss/creature_hurt_01.ogg",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/boss/creature_hurt_01.ogg",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/boss/creature_die_01.ogg",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/boss/creature_die_01.ogg",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/boss/spell_fire_04_boost.ogg",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/boss/spell_fire_04_boost.ogg",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/menuAudios/confirm_style_1_echo_007_boost.ogg",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/menuAudios/confirm_style_1_echo_007_boost.ogg",
+        "preloadAsMusic": false,
+        "preloadAsSound": true,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/ambiente/Tracks/Lost.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/ambiente/Tracks/Lost.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
+      },
+      {
+        "file": "audio/menuAudios/Distant.wav",
+        "kind": "audio",
+        "metadata": "",
+        "name": "audio/menuAudios/Distant.wav",
+        "preloadAsMusic": false,
+        "preloadAsSound": false,
+        "preloadInCache": false,
+        "userAdded": true
       }
     ]
   },
@@ -38373,9 +38523,9 @@
       "textAlignment": "center",
       "characterSize": 44,
       "color": {
-        "r": 255,
+        "b": 120,
         "g": 230,
-        "b": 120
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -38422,9 +38572,9 @@
       "textAlignment": "center",
       "characterSize": 44,
       "color": {
-        "r": 255,
+        "b": 120,
         "g": 230,
-        "b": 120
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -38471,9 +38621,9 @@
       "textAlignment": "center",
       "characterSize": 44,
       "color": {
-        "r": 255,
+        "b": 120,
         "g": 230,
-        "b": 120
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -38520,9 +38670,9 @@
       "textAlignment": "center",
       "characterSize": 44,
       "color": {
-        "r": 255,
+        "b": 120,
         "g": 230,
-        "b": 120
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -38569,9 +38719,9 @@
       "textAlignment": "center",
       "characterSize": 44,
       "color": {
-        "r": 255,
+        "b": 120,
         "g": 230,
-        "b": 120
+        "r": 255
       },
       "content": {
         "bold": false,
@@ -40275,6 +40425,12 @@
       "persistentUuid": "e2cfaaf0-4e6f-45fb-98f3-0bf04f1b059b",
       "type": "number",
       "value": 0
+    },
+    {
+      "name": "MusicaAtual",
+      "persistentUuid": "fbdc2a5c-4053-4680-b8d5-c1e2b42f8d06",
+      "type": "number",
+      "value": 0
     }
   ],
   "layouts": [
@@ -40284,7 +40440,6 @@
       "mangledName": "Cena_32Inicial",
       "name": "Cena Inicial",
       "r": 247,
-      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -225453,7 +225608,6 @@
           "name": "Tutorial",
           "source": "",
           "type": "BuiltinCommonInstructions::Group",
-          "parameters": [],
           "events": [
             {
               "type": "BuiltinCommonInstructions::Standard",
@@ -225604,7 +225758,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "parameters": []
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "MusicaEvents"
         }
       ],
       "layers": [
@@ -225900,7 +226062,6 @@
       "mangledName": "Cena_322",
       "name": "Cena 2",
       "r": 247,
-      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -468544,6 +468705,13 @@
             "includeConfig": 0
           },
           "target": "InimigosEvents"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "MusicaEvents"
         }
       ],
       "layers": [
@@ -468731,7 +468899,6 @@
       "mangledName": "CenaFinal",
       "name": "CenaFinal",
       "r": 247,
-      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -478170,6 +478337,13 @@
             "includeConfig": 0
           },
           "target": "InimigosEvents"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "MusicaEvents"
         }
       ],
       "layers": [
@@ -478357,7 +478531,6 @@
       "mangledName": "Cena_323",
       "name": "Cena 3",
       "r": 247,
-      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -514117,6 +514290,18 @@
                     "=",
                     "0"
                   ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "audio/boss/spell_fire_04_boost.ogg",
+                    "no",
+                    "100",
+                    "1"
+                  ]
                 }
               ]
             },
@@ -514661,6 +514846,53 @@
               "conditions": [
                 {
                   "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "BringerOfDeath",
+                    "Estado",
+                    "=",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "NumberObjectVariable"
+                  },
+                  "parameters": [
+                    "BringerOfDeath",
+                    "TempoAtaque",
+                    ">",
+                    "0.85"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "BuiltinCommonInstructions::Once"
+                  },
+                  "parameters": []
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "audio/boss/blade_01.ogg",
+                    "no",
+                    "100",
+                    "1"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
                     "value": "CollisionNP"
                   },
                   "parameters": [
@@ -514781,6 +515013,38 @@
                     "JaFoiAtingido",
                     "=",
                     "1"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "BringerOfDeath",
+                        "Vida",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "audio/boss/creature_hurt_01.ogg",
+                        "no",
+                        "80",
+                        "1"
+                      ]
+                    }
                   ]
                 }
               ]
@@ -514910,6 +515174,38 @@
                     "JaFoiAtingido",
                     "=",
                     "1"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "BringerOfDeath",
+                        "Vida",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "audio/boss/creature_hurt_01.ogg",
+                        "no",
+                        "80",
+                        "1"
+                      ]
+                    }
                   ]
                 }
               ]
@@ -515069,6 +515365,18 @@
                     "Animation",
                     "=",
                     "\"Death\""
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "audio/boss/creature_die_01.ogg",
+                    "no",
+                    "75",
+                    "1"
                   ]
                 }
               ]
@@ -515305,6 +515613,13 @@
             "includeConfig": 0
           },
           "target": "InimigosEvents"
+        },
+        {
+          "type": "BuiltinCommonInstructions::Link",
+          "include": {
+            "includeConfig": 0
+          },
+          "target": "MusicaEvents"
         }
       ],
       "layers": [
@@ -515492,7 +515807,6 @@
       "mangledName": "Menu",
       "name": "Menu",
       "r": 20,
-      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -515931,6 +516245,29 @@
                 "=",
                 "CameraCenterX() - TextoControles.Width() / 2"
               ]
+            },
+            {
+              "type": {
+                "value": "PlayMusicOnChannel"
+              },
+              "parameters": [
+                "",
+                "audio/menuAudios/Distant.wav",
+                "0",
+                "yes",
+                "50",
+                "1"
+              ]
+            },
+            {
+              "type": {
+                "value": "SetNumberVariable"
+              },
+              "parameters": [
+                "MusicaAtual",
+                "=",
+                "1"
+              ]
             }
           ]
         },
@@ -516003,6 +516340,18 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "audio/menuAudios/confirm_style_1_echo_007_boost.ogg",
+                "no",
+                "70",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "Scene"
               },
               "parameters": [
@@ -516027,6 +516376,18 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "audio/menuAudios/confirm_style_1_echo_007_boost.ogg",
+                "no",
+                "70",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "Scene"
@@ -516066,6 +516427,18 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "audio/menuAudios/confirm_style_1_echo_007_boost.ogg",
+                "no",
+                "70",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "Show"
               },
               "parameters": [
@@ -516100,6 +516473,18 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "audio/menuAudios/confirm_style_1_echo_007_boost.ogg",
+                "no",
+                "70",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "Quit"
@@ -516231,7 +516616,6 @@
       "mangledName": "Pausa",
       "name": "Pausa",
       "r": 20,
-      "renderer3DWorldScale": 100,
       "standardSortMethod": true,
       "stopSoundsOnStartup": true,
       "title": "",
@@ -516601,6 +516985,18 @@
           "actions": [
             {
               "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "\"audio/menuAudios/confirm_style_1_echo_007_boost.ogg\"",
+                "no",
+                "70",
+                "1"
+              ]
+            },
+            {
+              "type": {
                 "value": "PopScene"
               },
               "parameters": [
@@ -516634,6 +517030,18 @@
             }
           ],
           "actions": [
+            {
+              "type": {
+                "value": "PlaySound"
+              },
+              "parameters": [
+                "",
+                "\"audio/menuAudios/confirm_style_1_echo_007_boost.ogg\"",
+                "no",
+                "70",
+                "1"
+              ]
+            },
             {
               "type": {
                 "value": "Scene"
@@ -516762,29 +517170,6 @@
       ]
     }
   ],
-  "layoutsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "itemName": "Cena Inicial"
-      },
-      {
-        "itemName": "Cena 2"
-      },
-      {
-        "itemName": "CenaFinal"
-      },
-      {
-        "itemName": "Cena 3"
-      },
-      {
-        "itemName": "Menu"
-      },
-      {
-        "itemName": "Pausa"
-      }
-    ]
-  },
   "externalEvents": [
     {
       "associatedLayout": "Cena Inicial",
@@ -520035,6 +520420,18 @@
                     "=",
                     "\"Atack\""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "audio/snake/snake-bite.mp3",
+                    "no",
+                    "80",
+                    "1"
+                  ]
                 }
               ]
             }
@@ -520209,6 +520606,38 @@
                     "Animation",
                     "=",
                     "\"Atack\""
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Bat",
+                        "Estado",
+                        "=",
+                        "2"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "audio/bat/ogg/bat_01.ogg",
+                        "no",
+                        "90",
+                        "1"
+                      ]
+                    }
                   ]
                 }
               ]
@@ -520771,6 +521200,49 @@
                     "1"
                   ]
                 }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Bat",
+                        "Estado",
+                        "=",
+                        "4"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Bat",
+                        "Vida",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "audio/bat/ogg/bat_03.ogg",
+                        "no",
+                        "90",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
               ]
             },
             {
@@ -520898,6 +521370,49 @@
                     "JaFoiAtingido",
                     "=",
                     "1"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Bat",
+                        "Estado",
+                        "=",
+                        "4"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Bat",
+                        "Vida",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "audio/bat/ogg/bat_03.ogg",
+                        "no",
+                        "90",
+                        "1"
+                      ]
+                    }
                   ]
                 }
               ]
@@ -521092,6 +521607,68 @@
                     "Animation",
                     "=",
                     "\"Death\""
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Bat",
+                        "Estado",
+                        "=",
+                        "5"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "audio/bat/ogg/bat_02.ogg",
+                        "no",
+                        "100",
+                        "1"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "Snake",
+                        "Estado",
+                        "=",
+                        "5"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "audio/snake/snake-dying.mp3",
+                        "no",
+                        "55",
+                        "1"
+                      ]
+                    }
                   ]
                 }
               ]
@@ -522043,6 +522620,38 @@
                     "\"Attack\""
                   ]
                 }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "InimigosGlobais",
+                        "Estado",
+                        "=",
+                        "2"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "\"audio/orc/attack1.wav\"",
+                        "no",
+                        "85",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
               ]
             },
             {
@@ -522407,6 +523016,49 @@
                     "1"
                   ]
                 }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "InimigosGlobais",
+                        "Estado",
+                        "=",
+                        "3"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "InimigosGlobais",
+                        "Vida",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "\"audio/orc/hit1.wav\"",
+                        "no",
+                        "95",
+                        "1"
+                      ]
+                    }
+                  ]
+                }
               ]
             },
             {
@@ -522523,6 +523175,49 @@
                     "JaFoiAtingido",
                     "=",
                     "1"
+                  ]
+                }
+              ],
+              "events": [
+                {
+                  "type": "BuiltinCommonInstructions::Standard",
+                  "conditions": [
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "InimigosGlobais",
+                        "Estado",
+                        "=",
+                        "3"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "NumberObjectVariable"
+                      },
+                      "parameters": [
+                        "InimigosGlobais",
+                        "Vida",
+                        ">",
+                        "0"
+                      ]
+                    }
+                  ],
+                  "actions": [
+                    {
+                      "type": {
+                        "value": "PlaySound"
+                      },
+                      "parameters": [
+                        "",
+                        "\"audio/orc/hit1.wav\"",
+                        "no",
+                        "95",
+                        "1"
+                      ]
+                    }
                   ]
                 }
               ]
@@ -522725,6 +523420,18 @@
                     "=",
                     "\"Death\""
                   ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "\"audio/orc/death1.wav\"",
+                    "no",
+                    "100",
+                    "1"
+                  ]
                 }
               ]
             },
@@ -522821,6 +523528,18 @@
                     "TempoAtaque",
                     "=",
                     "0"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "PlaySound"
+                  },
+                  "parameters": [
+                    "",
+                    "\"audio/orc/death1.wav\"",
+                    "no",
+                    "100",
+                    "1"
                   ]
                 }
               ]
@@ -523491,31 +524210,72 @@
           "parameters": []
         }
       ]
+    },
+    {
+      "associatedLayout": "Cena Inicial",
+      "name": "MusicaEvents",
+      "events": [
+        {
+          "colorB": 228,
+          "colorG": 176,
+          "colorR": 74,
+          "creationTime": 0,
+          "name": "Musica ambiente",
+          "source": "",
+          "type": "BuiltinCommonInstructions::Group",
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::Standard",
+              "conditions": [
+                {
+                  "type": {
+                    "value": "DepartScene"
+                  },
+                  "parameters": []
+                },
+                {
+                  "type": {
+                    "value": "NumberVariable"
+                  },
+                  "parameters": [
+                    "MusicaAtual",
+                    "!=",
+                    "2"
+                  ]
+                }
+              ],
+              "actions": [
+                {
+                  "type": {
+                    "value": "PlayMusicOnChannel"
+                  },
+                  "parameters": [
+                    "",
+                    "audio/ambiente/Tracks/Lost.wav",
+                    "0",
+                    "yes",
+                    "45",
+                    "1"
+                  ]
+                },
+                {
+                  "type": {
+                    "value": "SetNumberVariable"
+                  },
+                  "parameters": [
+                    "MusicaAtual",
+                    "=",
+                    "2"
+                  ]
+                }
+              ]
+            }
+          ],
+          "parameters": []
+        }
+      ]
     }
   ],
-  "externalEventsFolderStructure": {
-    "folderName": "__ROOT",
-    "children": [
-      {
-        "itemName": "JogadorEvents"
-      },
-      {
-        "itemName": "HUDEvents"
-      },
-      {
-        "itemName": "InimigosEvents"
-      },
-      {
-        "itemName": "InimigosGlobaisEvents"
-      }
-    ]
-  },
-  "testsFolderStructure": {
-    "folderName": "__ROOT"
-  },
   "eventsFunctionsExtensions": [],
-  "externalLayouts": [],
-  "externalLayoutsFolderStructure": {
-    "folderName": "__ROOT"
-  }
+  "externalLayouts": []
 }
